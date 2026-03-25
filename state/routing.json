@@ -1,0 +1,7 @@
+{
+  "status": {
+    "primary": "down",
+    "backup": "down"
+  },
+  "active_service": "backup"
+}
